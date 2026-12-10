@@ -3,9 +3,9 @@ name: Pruebas unitarias con PyTest
 
 on:
   push:
-    branches: [principal]
+    branches: [main]
   pull_request:
-    branches: [principal]
+    branches: [main]
 
 jobs:
   pruebas:
